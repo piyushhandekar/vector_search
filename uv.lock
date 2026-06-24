@@ -2403,6 +2403,18 @@ wheels = [
 ]
 
 [[package]]
+name = "sqlitesearch"
+version = "0.1.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/9a/8f/db1af608bb07ba0aa725980256d952848054fca5356e04a62787d11cb4ce/sqlitesearch-0.1.2.tar.gz", hash = "sha256:77c57ebca35d2c5dafdc197ca7134a3d050d4c80822f320d8d0ddb23e514fc5f", size = 274926, upload-time = "2026-06-24T15:43:35.59Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/23/05/fec537cc657e09a3a1dc2c89be58ccf51bcef29b02939f2ce88fd8b304f0/sqlitesearch-0.1.2-py3-none-any.whl", hash = "sha256:7583f9ea778b20a060be194c9c6c6e9cae0e293dc6ec0f7361f9617324f5b0cf", size = 45376, upload-time = "2026-06-24T15:43:34.333Z" },
+]
+
+[[package]]
 name = "stack-data"
 version = "0.6.3"
 source = { registry = "https://pypi.org/simple" }
@@ -2676,6 +2688,7 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "requests" },
     { name = "sentence-transformers" },
+    { name = "sqlitesearch" },
 ]
 
 [package.metadata]
@@ -2686,6 +2699,7 @@ requires-dist = [
     { name = "python-dotenv", specifier = ">=1.2.2" },
     { name = "requests", specifier = ">=2.34.2" },
     { name = "sentence-transformers", specifier = ">=5.6.0" },
+    { name = "sqlitesearch", specifier = ">=0.1.2" },
 ]
 
 [[package]]
